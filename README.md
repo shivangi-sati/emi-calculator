@@ -2,6 +2,8 @@
 
 React + Tailwind app that takes a loan amount, annual interest rate and tenure, then shows the monthly EMI, total interest and total payment.
 
+Live demo: https://emi-calculator-chkj.vercel.app/
+
 ## Run
 
 ```bash
